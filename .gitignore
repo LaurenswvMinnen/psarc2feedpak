@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# GUI settings file (lives in your home dir; keeps local paths)
+.psarc2feedpak.json
+
+# audio decoders - grab these yourself, don't redistribute them
+ww2ogg
+ww2ogg.exe
+vgmstream-cli
+vgmstream-cli.exe
+packed_codebooks_aoTuV_603.bin
+
+# don't commit copyrighted game content
+*.psarc
+*.feedpak
